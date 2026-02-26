@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: genai-rag-agent
+    env: node
+    plan: free
+    buildCommand: "npm install --legacy-peer-deps"
+    startCommand: "node server.js"
