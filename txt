@@ -1,0 +1,13 @@
+commands on terminal ran
+npm init -y
+npm i @langchain/pinecone @langchain/core @pinecone-database/pinecone @langchain/community @google/genai @langchain/google-genai @langchain/textsplitters dotenv pdf-parse readline-sync
+
+//T LOAD pdf
+import { PDFLoader } from '@langchain/community/document_loaders/fs/pdf';
+
+# //PRODUCTION RAG TREE LINKEDLN
+
+
+require 2 terminalcommands
+1. node index.js
+2. node query.js
